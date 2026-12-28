@@ -35,5 +35,5 @@ Because this is a custom open-source extension, you install it directly using Go
 ## Last Updated
 
 <!-- TIMESTAMP_START -->
-_Last updated: 2026-12-27 23:30 UTC_
+_Last updated: 2026-12-28 03:19 UTC_
 <!-- TIMESTAMP_END -->
